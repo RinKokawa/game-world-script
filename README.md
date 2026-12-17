@@ -13,7 +13,7 @@
 安装稳定版 Rust 和 Cargo，在仓库根目录运行以下命令。
 
 ```sh
-cargo test --workspace
+cargo test --workspace --all-targets
 cargo run -p gws-runtime --example duel
 cargo run -p gws-compiler -- examples/duel.gws
 ```

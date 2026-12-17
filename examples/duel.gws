@@ -1,0 +1,10 @@
+// Draft. The host supplies hit and the interruption rule.
+behavior Strike(target) {
+    duration = 300
+    complete {
+        hit(target)
+    }
+}
+
+at 1000 { A.Strike(B) }
+at 1003 { B.Strike(A) }

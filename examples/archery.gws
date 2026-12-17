@@ -1,0 +1,12 @@
+// Each step uses the same arrow.
+method Shoot(arrow, bow, target) {
+    if !bow.loaded(arrow) {
+        Take(arrow)
+        Load(bow, arrow)
+    }
+    parallel {
+        Draw(bow)
+        Aim(target)
+    }
+    Release(bow, arrow)
+}
